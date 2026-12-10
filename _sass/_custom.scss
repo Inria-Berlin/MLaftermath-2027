@@ -8,16 +8,3 @@
     text-decoration: underline;
     color: $active-color;
 }
-/* venue page: address next to the photo, stacked on narrow screens */
-.venue {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-start;
-    gap: $spacing-unit;
-    > div {
-        flex: 1 1 220px;
-    }
-    > figure {
-        flex: 0 1 260px;
-    }
-}
